@@ -1,3 +1,6 @@
+<img width="949" height="471" alt="Screenshot 2026-12-14 123247" src="https://github.com/user-attachments/assets/5c0e76e0-464d-4871-afe5-4fda50b43dcd" />
+
+
 # SIMRS Sederhana - PHP & MySQL
 
 Aplikasi Sistem Informasi Manajemen Rumah Sakit sederhana berbasis **PHP murni** (tanpa framework) dan **MySQL/MariaDB**, dengan fokus pada **keamanan SQL injection** dan kemudahan operasional petugas.

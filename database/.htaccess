@@ -1,0 +1,4 @@
+# Cegah akses langsung ke file SQL
+<Files "*.sql">
+    Require all denied
+</Files>

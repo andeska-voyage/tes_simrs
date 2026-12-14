@@ -1,0 +1,91 @@
+/* ===== Custom styles SIMRS ===== */
+:root {
+    --simrs-primary: #0d6efd;
+    --simrs-success: #198754;
+    --simrs-warning: #ffc107;
+    --simrs-danger:  #dc3545;
+}
+
+body {
+    background-color: #f5f7fb;
+    font-family: 'Segoe UI', Roboto, system-ui, -apple-system, sans-serif;
+}
+
+.navbar-brand i { color: #fff; opacity: .9; }
+
+.card {
+    border: 0;
+    border-radius: .75rem;
+    box-shadow: 0 2px 10px rgba(0,0,0,.04);
+}
+.card-header {
+    background: #fff;
+    border-bottom: 1px solid #eef2f7;
+    border-radius: .75rem .75rem 0 0 !important;
+    font-weight: 600;
+}
+
+.table thead th {
+    background: #eef2f7;
+    color: #344054;
+    font-size: .82rem;
+    text-transform: uppercase;
+    letter-spacing: .04em;
+    border-bottom: 2px solid #dde3ec;
+}
+
+.stat-card {
+    border-left: 4px solid var(--simrs-primary);
+    border-radius: .5rem;
+}
+.stat-card.stat-success { border-left-color: var(--simrs-success); }
+.stat-card.stat-warning { border-left-color: var(--simrs-warning); }
+.stat-card.stat-danger  { border-left-color: var(--simrs-danger); }
+.stat-card .stat-value {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #1f2937;
+}
+.stat-card .stat-label {
+    font-size: .82rem;
+    color: #6b7280;
+    text-transform: uppercase;
+    letter-spacing: .05em;
+}
+
+/* Badge antrian status */
+.badge-status-menunggu  { background-color: #f59e0b; }
+.badge-status-dipanggil{ background-color: #2563eb; color: #fff; }
+.badge-status-selesai  { background-color: #16a34a; }
+.badge-status-batal    { background-color: #dc2626; }
+
+/* Layar antrian */
+.queue-screen {
+    background: linear-gradient(135deg, #1e3a8a 0%, #0f172a 100%);
+    color: #fff;
+    min-height: 100vh;
+}
+.queue-screen .display-number {
+    font-size: 8rem;
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: -.04em;
+}
+.queue-screen .poli-name {
+    font-size: 2.2rem;
+    font-weight: 600;
+}
+
+.ticket-print {
+    width: 320px;
+    padding: 16px;
+    border: 2px dashed #94a3b8;
+    border-radius: 8px;
+    background: #fff;
+}
+
+@media print {
+    .navbar, footer, .no-print { display: none !important; }
+    body { background: #fff !important; }
+    .ticket-print { border: 1px solid #999; }
+}

@@ -1,0 +1,23 @@
+# .htaccess - keamanan tambahan untuk Apache
+
+# Jangan izinkan direct access ke file sensitif
+<FilesMatch "\.(sql|md|log|ini|sh)$">
+    Require all denied
+</FilesMatch>
+
+# Jangan list isi direktori
+Options -Indexes
+
+# Default charset
+AddDefaultCharset UTF-8
+
+# Sembunyikan informasi server
+ServerSignature Off
+
+# Aktifkan mod_rewrite jika ingin pretty URL (opsional)
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    # Redirect HTTP ke HTTPS (uncomment jika sudah pakai HTTPS)
+    # RewriteCond %{HTTPS} off
+    # RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+</IfModule>
